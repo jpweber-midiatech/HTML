@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Site Básico com Paleta Harmoniosa</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #F4F6F8;
+            color: #2C3E50;
+        }
+
+        header {
+            background-color: #2C3E50;
+            color: #FFFFFF;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #4A90E2;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        section {
+            flex: 3;
+            background-color: #FFFFFF;
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #EAECEE;
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        button {
+            background-color: #2ECC71;
+            color: #FFFFFF;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #27AE60;
+        }
+
+        a.link {
+            color: #4A90E2;
+            text-decoration: none;
+        }
+
+        a.link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #2C3E50;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Meu Site Simples</h1>
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Sobre</a>
+        <a href="#">Contato</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>Conteúdo Principal</h2>
+        <p>
+            Este é um exemplo de seção principal do site. Aqui você pode colocar
+            textos, imagens ou qualquer conteúdo relevante.
+        </p>
+
+        <button>Clique Aqui</button>
+
+        <p>
+            Saiba mais acessando este
+            <a href="#" class="link">link informativo</a>.
+        </p>
+    </section>
+
+    <aside>
+        <h3>Conteúdo Lateral</h3>
+        <p>
+            O aside é ideal para informações complementares, avisos ou links úteis.
+        </p>
+    </aside>
+
+</div>
+
+<footer>
+    <p>© 2026 - Site Exemplo</p>
+</footer>
+
+</body>
+</html>

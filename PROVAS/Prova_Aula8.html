@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Pessoal</title>
+  <style>
+    :root {
+      --primary: #2c3e50;
+      --accent: #3498db;
+      --bg: #f4f6f8;
+      --spacing: 20px;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--primary);
+    }
+
+    header {
+      background: var(--primary);
+      color: white;
+      padding: var(--spacing);
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: var(--spacing);
+    }
+
+    .intro {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing);
+      flex-wrap: wrap;
+    }
+
+    .intro img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .section {
+      margin-top: var(--spacing);
+    }
+
+    .cards {
+      display: flex;
+      gap: var(--spacing);
+      flex-wrap: wrap;
+    }
+
+    .card {
+      flex: 1 1 250px;
+      background: white;
+      padding: var(--spacing);
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: var(--accent);
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    footer {
+      text-align: center;
+      padding: var(--spacing);
+      margin-top: var(--spacing);
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .intro {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Julia Weber</h1>
+    <p>Turismóloga e programadora Full-Stack</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Introdução -->
+    <section class="intro section">
+      <img src="IMG_20241221_121924.jpg" alt="Foto de perfil">
+      <div>
+        <h2>Sobre mim</h2>
+        <p>Profissional multidisciplinar com experiência em turismo, marketing digital e desenvolvimento de soluções digitais, atuando na criação e expansão do Roteiro Holístico Brasil. Possui forte habilidade em gestão de redes sociais, produção de conteúdo, edição de vídeos e uso de inteligência artificial para impulsionar visibilidade e engajamento.
+
+        Com perfil analítico e criativo, combina conhecimentos em tecnologia (com foco em Python e desenvolvimento web) com visão estratégica de negócios, desenvolvendo projetos que conectam bem-estar, turismo e inovação digital.
+
+        Fluente em cinco idiomas, busca oportunidades que proporcionem crescimento internacional, autonomia financeira e impacto positivo na vida das pessoas.</p>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section class="section">
+      <h2>Habilidades</h2>
+      <div class="cards">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="section">
+      <h2>Projetos</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Roteiro Holístico Brasil</h3>
+          <p>O Roteiro Holístico Brasil é uma plataforma digital desenvolvida para mapear, organizar e dar visibilidade ao ecossistema de terapias integrativas no Brasil. Como fundadora, identifiquei uma lacuna clara no mercado: a dificuldade de conexão entre terapeutas qualificados e pessoas em busca de experiências de bem-estar confiáveis e acessíveis.</p>
+        </div>
+        <div class="card">
+          <h3>Gestão de Redes</h3>
+          <p>Tenho sólida experiência na gestão de redes sociais para contas profissionais, atuando de forma estratégica para transformar presença digital em crescimento real de marca e geração de oportunidades. Meu trabalho vai além da publicação de conteúdo — envolve planejamento, posicionamento e execução orientada por resultados.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiência -->
+    <section class="section">
+      <h2>Experiência</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Empresa X</h3>
+          <p>Cargo e descrição da experiência.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section contact">
+      <h2>Contato</h2>
+      <p>Redes sociais: LinkedIn | Instagram | GitHub</p>
+
+      <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu email" required>
+        <textarea rows="4" placeholder="Sua mensagem"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 - Julia Weber</p>
+  </footer>
+
+</body>
+</html>

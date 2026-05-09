@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Variáveis CSS Responsivas</title>
+  <style>
+    /* =========================
+       Variáveis Globais (Mobile First)
+       ========================= */
+    :root {
+      --font-title: 24px;
+      --font-text: 14px;
+      --spacing: 10px;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+    }
+
+    .container {
+      padding: var(--spacing);
+    }
+
+    h1 {
+      font-size: var(--font-title);
+      margin-bottom: var(--spacing);
+    }
+
+    p {
+      font-size: var(--font-text);
+      margin-bottom: var(--spacing);
+      line-height: 1.5;
+    }
+
+    .card {
+      background: white;
+      padding: var(--spacing);
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      margin-bottom: var(--spacing);
+    }
+
+    /* =========================
+       Tablet
+       ========================= */
+    @media (min-width: 768px) {
+      :root {
+        --font-title: 32px;
+        --font-text: 16px;
+        --spacing: 15px;
+      }
+    }
+
+    /* =========================
+       Desktop
+       ========================= */
+    @media (min-width: 1024px) {
+      :root {
+        --font-title: 40px;
+        --font-text: 18px;
+        --spacing: 20px;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+      <h1>Título Responsivo</h1>
+      <p>
+        Este exemplo utiliza variáveis CSS definidas no :root para controlar tamanhos de fonte e espaçamento.
+        Conforme o tamanho da tela muda, os valores das variáveis também mudam através de media queries.
+      </p>
+    </div>
+
+    <div class="card">
+      <h1>Layout Adaptável</h1>
+      <p>
+        Em telas menores, o conteúdo é mais compacto. Em telas maiores, o espaçamento e a tipografia aumentam,
+        melhorando a legibilidade e a experiência do usuário.
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>

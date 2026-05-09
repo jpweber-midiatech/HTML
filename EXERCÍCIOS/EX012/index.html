@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midias em HTML</title>
+</head>
+<body>
+    <h1>Imagem dinâmica</h1>
+    <p>Tente abrir esse site em varios dispositivos diferentes ou simplesmente iu aumente e diminua o tamanho do navegador.</p>
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/imagem-p.png">
+        <source media="(max-width: 1050px)" srcset="imagens/imagem-m.png">
+        <img src="imagens/imagem-g.png" alt="Imagem flexível">
+    </picture>
+    <h1>Reproduzindo audio</h1>
+    <p>Vamos aprender a reporduzir audios no HTML</p>
+    <audio src="midias/povoada.mp3" controls autoplay>musica povoada</audio>
+
+    <h1>Reproduzindo vídeos</h1>
+    <p>Vamos aprender a rodar videos hospedados localmente.</p>
+    <video src="videos/Roteiro Holistico Video app.mp4" width="500px" poster="videos/Design sem nome.png" controls >video do roteiro</video>
+
+    <h1>Incorporando videos do Youtube</h1>
+    <p>Basta escolher o vídeo e no botão de compartilhar vamos escolher INCORPORAR</p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/XPky2GIfAeA?si=mps4B7CSZjovszlo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</body>
+</html>

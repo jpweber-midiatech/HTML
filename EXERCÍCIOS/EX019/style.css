@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+body {
+    background-color: #00857D;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: #00F0E0;
+}
+
+h1#principal {
+    text-align: center;
+    background-color: #21C5BA;
+    color: white;
+}
+h2.aprendendo {
+    color: #00F0E0;
+}
+
+h2.basico {
+    color: #21C5BA;
+}
+
+h2.intermediario {
+    color: #349B94;
+}
+
+h2.avançado {
+    color: #38706C;
+}
+
+p {
+    color: rgb(189, 239, 248);
+}
